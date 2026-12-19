@@ -6,7 +6,7 @@
 
 ## 🧭 Perfil
 
-<img align="right" width="190" src="https://raw.githubusercontent.com/anaaragones-lawyer/anaaragones-lawyer/main/assets/ana.jpg" alt="Ana Cecilia Aragonés" style="border-radius: 8px;" />
+<img align="right" width="190" src="https://raw.githubusercontent.com/anaaragones-lawyer/anaaragones-lawyer/main/ana.jpg" alt="Ana Cecilia Aragonés" style="border-radius: 8px;" />
 
 Estudio Abogacía en la Universidad de Buenos Aires, dentro del Ciclo Profesional Orientado con orientación en Derecho Privado. Me especializo en Derecho Civil: contratos, obligaciones y derecho de familia, áreas donde un error de interpretación o de forma tiene consecuencias económicas y personales concretas.
 
@@ -74,11 +74,11 @@ Mi experiencia combina análisis jurídico y trato directo con personas. En la F
 
 <div align="center">
   <a href="https://www.linkedin.com/in/anaaragones29/">
-    <img src="https://raw.githubusercontent.com/anaaragones-lawyer/anaaragones-lawyer/main/assets/linkedin.png" width="48" alt="LinkedIn" />
+    <img src="https://raw.githubusercontent.com/anaaragones-lawyer/anaaragones-lawyer/main/linkedin.png" width="48" alt="LinkedIn" />
   </a>
   &nbsp;&nbsp;
   <a href="https://mail.google.com/mail/?view=cm&fs=1&to=anaaragones.cec%40gmail.com&su=Hola%2C%20quisiera%20contactarla&body=Hola%20Ana%2C%20mi%20nombre%20es...%20Quer%C3%ADa%20consultarla%20sobre...">
-    <img src="https://raw.githubusercontent.com/anaaragones-lawyer/anaaragones-lawyer/main/assets/gmail.png" width="48" alt="Correo electrónico" />
+    <img src="https://raw.githubusercontent.com/anaaragones-lawyer/anaaragones-lawyer/main/gmail.png" width="48" alt="Correo electrónico" />
   </a>
   &nbsp;&nbsp;
   <a href="https://github.com/anaaragones-lawyer/Portfolio">
